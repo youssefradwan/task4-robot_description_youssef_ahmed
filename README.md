@@ -125,7 +125,8 @@ The Transform (TF) Tree represents the geometric relationship between every part
 
 ### Robot in RViz
 
-*(Drag and drop your RViz robot screenshot here)*
+<img width="664" height="563" alt="image" src="https://github.com/user-attachments/assets/86bb18bd-1fbc-49aa-9e73-a109369ed171" />
+
 
 ### TF Tree
 
@@ -138,8 +139,10 @@ The Transform (TF) Tree represents the geometric relationship between every part
 ### LiDAR Visualization
 
 <img width="670" height="560" alt="image" src="https://github.com/user-attachments/assets/e858f1c1-8c7d-4795-8d8e-792bae1a5dc5" />
+<img width="700" height="637" alt="image" src="https://github.com/user-attachments/assets/b76a8840-c7ba-4f62-810a-2b1cb6833fe5" />
 
 
 ### Camera Visualization
 
-*(Drag and drop your RViz screenshot showing the bottom-left camera feed window here)*
+<img width="345" height="185" alt="image" src="https://github.com/user-attachments/assets/1fdb10ed-efe2-47f1-9edf-1ef1e00b53c0" />
+
